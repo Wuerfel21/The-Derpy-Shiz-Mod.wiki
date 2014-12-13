@@ -1,6 +1,6 @@
 The Piggycorn is a cute little animal found mostly in the Magic Forest.
 
-They can be bred with cookies(their children dont have horns).
+They can be bred with cookies(their children dont have horns until they are grown up).
 
 But their best use is saddleing and riding them, cause they can be steered no matter what you have in your hand!
 
