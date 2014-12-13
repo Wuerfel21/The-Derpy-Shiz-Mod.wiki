@@ -44,32 +44,38 @@ Copper armor is a bit better than gold, with durability double leather durabilit
 
 ## Special Equipment
 ### Amber Sword
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_amber.png" align="left" height="48" width="48" >
 The Amber Sword deals average damage and has the durability of copper.
 So what is this sword for? It has a really good enchantability!
 
 ***
 
 ### Lapis Sword
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_lapis.png" align="left" height="48" width="48" >
 With even worse stats than the amber sword and even higher enchantability, this sword is perfect for enchantment-freaks!
 
 ***
 
 ### Fake Diamond Hoe
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/hoe_fakediamond.png" align="left" height="48" width="48" >
 The only tool you can make out of fake diamonds. Suprisingly high durability.
 
 ***
 
 ### Turquoise Axe
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/axe_turquoise.png" align="left" height="48" width="48" >
 An harvest level of diamond, but otherwise rather bad.
 
 ***
 
 ### Enderium Sword
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_enderium.png" align="left" height="48" width="48" >
 The sword with the most attack damage, but enchantability is rather low and durability is a bit lower than diamond.
 
 ***
 
 ### Dark Cloak
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/dark_cloak.png" align="left" height="48" width="48" >
 When worn, gives you an infinite speed boost.
 When the player wearing it is invisible, the dark cloak turns invisible, too.
 
@@ -78,6 +84,7 @@ When a player wearing the dark cloak holds the dark sword, he/she/it gets infini
 ***
 
 ### Dark Sword
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_darkness.png" align="left" height="48" width="48" >
 When hold, gives you infinite haste.
 When the player holding it is invisible, the dark sword turns invisible, too.
 
@@ -86,9 +93,11 @@ When a player wearing the dark cloak holds the dark sword, he/she/it gets infini
 ***
 
 ### Wuerfelium Sword
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_wuerfelium.png" align="left" height="48" width="48" >
 It lights up(texture change(only visible in your actual hand, not in your hotbar/inventory)) when monsters(except enderman) are near.
 
 ***
 
 ### Wuerfelium Pickaxe
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/pickaxe_wuerfelium.png" align="left" height="48" width="48" >
 Works same as the sword, but for ores instead of monsters.
