@@ -82,3 +82,13 @@ When hold, gives you infinite haste.
 When the player holding it is invisible, the dark sword turns invisible, too.
 
 When a player wearing the dark cloak holds the dark sword, he/she/it gets infinite invisibility.
+
+***
+
+### Wuerfelium Sword
+It lights up(texture change(only visible in your actual hand, not in your hotbar/inventory)) when monsters(except enderman) are near.
+
+***
+
+### Wuerfelium Pickaxe
+Works same as the sword, but for ores instead of monsters.
