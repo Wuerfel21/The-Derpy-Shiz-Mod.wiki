@@ -4,8 +4,20 @@ Im going to compare things against vanilla materials, if you want absolute value
 
 ## Complete Sets
 ### Titanium
+Titanium is generally a bit better than iron.
+
 Titanium tools can mine the same things iron can, but are a tiny bit slower.
 Titanium tools also have 4 times the durability of iron and deal 0.25 points more damage than iron and have the enchantability of diamond (diamond is bad for enchanting).
 
-A full set of titanium armor gives you one armor point more than iron and has a bit less than double the durability.
+A full set of titanium armor gives you two armor points more than iron and has a bit less than double the durability.
 But the enchantability of it is rather low.
+
+### Ruby
+Ruby is a tiny bit worse than diamond.
+
+Ruby tools mine same as diamond, just a bit slower and with a durability of titanium.
+Ruby has a good enchantability.
+Ruby armor is one point worse than Diamond, but has a bit less durability and bad enchantability.
+
+### Amethyst
+Amethyst is generally better than diamond(but extremly hard to find).
