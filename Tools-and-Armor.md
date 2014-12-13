@@ -41,3 +41,13 @@ Coppers durability is lower than irons, mining speed between stone and iron, dam
 Coppers enchantability is as titanium.
 
 Copper armor is a bit better than gold, with durability double leather durability.
+
+## Special Equipment
+### Amber Sword
+The Amber Sword deals average damage and has the durability of copper.
+So what is this sword for? It has a really good enchantability!
+
+***
+
+### Lapis Sword
+With even worse stats than the amber sword and even higher enchantability, this sword is perfect for enchantment-freaks!
