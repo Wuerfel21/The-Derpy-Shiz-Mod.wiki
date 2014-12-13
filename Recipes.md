@@ -1,0 +1,1 @@
+Until i find a painless method of creating recipe images, use NotEnoughItems.
