@@ -51,3 +51,34 @@ So what is this sword for? It has a really good enchantability!
 
 ### Lapis Sword
 With even worse stats than the amber sword and even higher enchantability, this sword is perfect for enchantment-freaks!
+
+***
+
+### Fake Diamond Hoe
+The only tool you can make out of fake diamonds. Suprisingly high durability.
+
+***
+
+### Turquoise Axe
+An harvest level of diamond, but otherwise rather bad.
+
+***
+
+### Enderium Sword
+The sword with the most attack damage, but enchantability is rather low and durability is a bit lower than diamond.
+
+***
+
+### Dark Cloak
+When worn, gives you an infinite speed boost.
+When the player wearing it is invisible, the dark cloak turns invisible, too.
+
+When a player wearing the dark cloak holds the dark sword, he/she/it gets infinite invisibility.
+
+***
+
+### Dark Sword
+When hold, gives you infinite haste.
+When the player holding it is invisible, the dark sword turns invisible, too.
+
+When a player wearing the dark cloak holds the dark sword, he/she/it gets infinite invisibility.
