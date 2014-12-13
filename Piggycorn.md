@@ -8,4 +8,6 @@ They drop some porkchops and their horn.
 
 <img src="https://raw.githubusercontent.com/Wuerfel21/hairy-octo-batman/master/wiki-stuff/derpyshiz/piggycorn.png" align="left">
 
+
+The other pig is just a normal pig, the piggycorns hed is at the bottom
 <img src="https://raw.githubusercontent.com/Wuerfel21/hairy-octo-batman/master/wiki-stuff/derpyshiz/ride.png" align="left">
