@@ -1,5 +1,6 @@
 Pattern wool is what it says on the tin: wool with patterns.
 There are 16 styles of pattern wool.
+These can also be made into carpets.
 
 A picture for the dumb:
 
