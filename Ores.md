@@ -30,6 +30,7 @@ The 16 ores are:
 * Electrimite
   * No current use, but the block has an awesome color
 * Darkness
+  * Can only be mined in complete darkness
   * Used to make the dark cloak and sword
 * Tin
   * No current use
