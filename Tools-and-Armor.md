@@ -86,6 +86,7 @@ When a player wearing the dark cloak holds the dark sword, he/she/it gets infini
 ### Dark Sword
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_darkness.png" align="left" height="48" width="48" >
 When hold, gives you infinite haste.
+Mobs/Players/whatever hit get a few seconds of Blindness.
 When the player holding it is invisible, the dark sword turns invisible, too.
 
 When a player wearing the dark cloak holds the dark sword, he/she/it gets infinite invisibility.
