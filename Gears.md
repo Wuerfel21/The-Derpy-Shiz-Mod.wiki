@@ -1,0 +1,1 @@
+Gears are crafting components that can be made from many materials.
