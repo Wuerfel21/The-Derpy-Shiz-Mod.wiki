@@ -20,3 +20,9 @@ A decorative block that is made from a deadbush and a fake diamond.
 
 ### Piggycorn Horn
 Dropped by Piggycorns, used for some tools.
+
+### Nuggets, Shards and Fragments
+Work just like gold nuggets.
+
+### Dusts
+Will be used in future stuff, no function currently.
