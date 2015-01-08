@@ -1,5 +1,8 @@
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/hammer.png" align="left" height="128" width="128" >
 This massive iron tool is used not only to break rotary components and axises, but also to rotate certain blocks (rightclick).
+
+This Tool has [[multiple modes|Item Modes]]
+
 Here is a list of everythingthat can be rotated:
 * Axis
 * Gearboxes
