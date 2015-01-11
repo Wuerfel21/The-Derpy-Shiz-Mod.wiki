@@ -7,4 +7,4 @@ A picture of both with their logs and saplings:
 While both can be found in the magic forest, ebony trees spawn rarely in every forest biome.
 
 Ebony trees need a stone axe to properly fell them.
-Ebony trees need a diamond or turquoise axe to properly fell them.
+Magic trees need a diamond or turquoise axe to properly fell them.
