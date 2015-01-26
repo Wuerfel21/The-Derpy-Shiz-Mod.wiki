@@ -115,13 +115,23 @@ This Item has [[special actions|Special Actions]].
 
 ### Mother Natures Blade
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_natural.png" align="left" height="48" width="48" >
+Can build leaf walls, but cant hurt friendly animals.
+This Item has [[multiple modes|Item Modes]].
+This Item has [[special actions|Special Actions]].
 
 ***
 
 ### Storm Katana
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_wind.png" align="left" height="48" width="48" >
+Can launch the player into the air, stop fall damge, and give infinite buffs.
+This Item has [[multiple modes|Item Modes]].
+This Item has [[special actions|Special Actions]].
 
 ***
 
 ### Flood Cutlass
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_water.png" align="left" height="48" width="48" >
+Can bring the player to the surface of the water/the seaground, give infinite water breathing, and freeze mobs.
+Gives infinite water breathing when held.
+This Item has [[multiple modes|Item Modes]].
+This Item has [[special actions|Special Actions]].
