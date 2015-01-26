@@ -136,3 +136,20 @@ Can bring the player to the surface of the water/the seaground, give infinite wa
 Gives infinite water breathing when held.
 This Item has [[multiple modes|Item Modes]].
 This Item has [[special actions|Special Actions]].
+
+***
+
+### Stone Armor
+Stone armor is really heavy, each pice reducing the players ability to jump and swim.
+Headblocker and Straightjacket give infinite mining fatigue, legs and hobbles give infinite slowness.
+
+***
+
+### Water Armor
+Water armor gives alot of infinite buffs when the player is in water:
+Helmet: night vision
+Chestplate: haste
+Leggings: regeneration
+Boots: strength
+
+when the player falls into lava, water armor turns into stone armor.
