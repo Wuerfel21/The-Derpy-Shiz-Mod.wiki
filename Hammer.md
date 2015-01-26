@@ -6,6 +6,7 @@ This Tool has [[multiple modes|Item Modes]]
 Here is a list of everythingthat can be rotated:
 * Axis
 * Gearboxes
+* Cranks
 * Stairs (shift to flip the stairs like that dude: (╯°□°）╯ )
 * Furnaces
 * Redstone repeaters and comperators
