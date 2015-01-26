@@ -124,6 +124,7 @@ This Item has [[special actions|Special Actions]].
 ### Storm Katana
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_wind.png" align="left" height="48" width="48" >
 Can launch the player into the air, stop fall damge, and give infinite buffs.
+When blocking, negates all fall damage.
 This Item has [[multiple modes|Item Modes]].
 This Item has [[special actions|Special Actions]].
 
