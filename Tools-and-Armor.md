@@ -153,3 +153,8 @@ Leggings: regeneration
 Boots: strength
 
 when the player falls into lava, water armor turns into stone armor.
+
+***
+
+### Circlets, Top Hats, Basecaps
+These can be made in a variety of styles, and serve a mostly decorative purpose.
