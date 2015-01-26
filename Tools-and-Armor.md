@@ -102,3 +102,11 @@ It lights up(texture change(only visible in your actual hand, not in your hotbar
 ### Wuerfelium Pickaxe
 <img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/pickaxe_wuerfelium.png" align="left" height="48" width="48" >
 Works same as the sword, but for ores instead of monsters.
+
+***
+
+### Nether Edge
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_fire.png" align="left" height="48" width="48" >
+Lights mobs on fire, and is able to shoot fireballs.
+This Item has [[multiple modes|Item Modes]].
+This Item has [[special actions|Special Actions]].
