@@ -110,3 +110,18 @@ Works same as the sword, but for ores instead of monsters.
 Lights mobs on fire, and is able to shoot fireballs.
 This Item has [[multiple modes|Item Modes]].
 This Item has [[special actions|Special Actions]].
+
+***
+
+### Mother Natures Blade
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_natural.png" align="left" height="48" width="48" >
+
+***
+
+### Storm Katana
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_wind.png" align="left" height="48" width="48" >
+
+***
+
+### Flood Cutlass
+<img style="image-rendering: pixelated;" src="https://raw.githubusercontent.com/Wuerfel21/The-Derpy-Shiz-Mod/master/src/main/resources/assets/derpyshiz/textures/items/sword_water.png" align="left" height="48" width="48" >
