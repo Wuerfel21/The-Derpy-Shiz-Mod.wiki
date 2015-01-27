@@ -3,7 +3,7 @@ This massive iron tool is used not only to break rotary components and axises, b
 
 This Tool has [[multiple modes|Item Modes]]
 
-Here is a list of everythingthat can be rotated:
+Here is a list of everything that can be rotated:
 * Axis
 * Gearboxes
 * Cranks
