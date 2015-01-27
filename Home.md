@@ -5,3 +5,9 @@ Welcome to the wiki of the Derpy Shiz Mod!
 Feel free to look around!
 
 (The page list is on the right)
+
+Some important pages:
+* [[Tools and Armor||Tools and Armor]]
+* [[Millstone|Millstone]]
+* [[Item Modes|Item Modes]]
+* [[Special Actions|Special Actions]]
