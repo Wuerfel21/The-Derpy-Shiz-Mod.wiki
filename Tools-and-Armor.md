@@ -158,3 +158,13 @@ when the player falls into lava, water armor turns into stone armor.
 
 ### Circlets, Top Hats, Basecaps
 These can be made in a variety of styles, and serve a mostly decorative purpose.
+
+***
+
+### Longsword/Long tools/Broad Axe
+These are bigger versions of the titanium tools. Their size allows doing multiple things at once:
+* Longsword: damages all entities near the one the player hit
+* Long Pickaxe: mines all pickaxe-mineable blocks in a 3x3x3 cube around the block the player broke
+* Longshovel: similiar to the Long Pickaxe, but as a shovel
+* Broad axe: when felling a tree, it attempts to fell the whole tree(think treecapitor), when breaking something else, it is like the Long Pickaxe, but as a axe
+* Longhoe: tills all dirt in a 7x7 area
